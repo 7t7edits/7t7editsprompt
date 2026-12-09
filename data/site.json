@@ -1,0 +1,15 @@
+{
+  "name": "7t7editsPROMPT",
+  "tagline": "WATCH THE REEL. COPY THE PROMPT. CREATE YOUR OWN.",
+  "description": "A free library of original AI-generated Reels. Watch the reel, copy the exact prompt, and create your own.",
+  "siteUrl": "",
+  "instagram": "7t7__edits",
+  "categories": [
+    { "id": "ai-video", "name": "AI Video Prompts" },
+    { "id": "cinematic-reels", "name": "Cinematic Reels" },
+    { "id": "lyrics-reels", "name": "Lyrics Reels" },
+    { "id": "paper-cut-lightbox", "name": "Paper-cut Lightbox" },
+    { "id": "ai-photography", "name": "AI Photography" },
+    { "id": "other-creative", "name": "Other Creative Prompts" }
+  ]
+}

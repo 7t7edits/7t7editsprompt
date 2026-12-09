@@ -1,0 +1,54 @@
+[
+  {
+    "id": "001",
+    "title": "Romantic Cinematic Reel",
+    "category": "cinematic-reels",
+    "description": "A slow rooftop dance at blue hour with warm string lights and a teal-amber film grade.",
+    "prompt": "Cinematic 9:16 vertical video. A couple slow-dancing on a rain-soaked rooftop at blue hour, city lights glowing as soft bokeh behind them, warm tungsten string lights overhead, gentle rain falling through the light. Slow dolly-in, anamorphic lens flare, shallow depth of field, subtle film grain, teal and amber color grade, emotional and intimate mood, 24fps, 8 seconds.\n\nNegative prompt: text, watermark, logo, distorted hands, extra fingers, flickering, low resolution.",
+    "video": "",
+    "thumbnail": "",
+    "tags": ["romantic", "cinematic", "rain", "couple"],
+    "date": "2026-12-01",
+    "trending": true,
+    "published": true
+  },
+  {
+    "id": "002",
+    "title": "Paper-cut Lightbox Reel",
+    "category": "paper-cut-lightbox",
+    "description": "A glowing layered paper-cut shadow box of a moonlit forest, with slow camera parallax.",
+    "prompt": "Macro shot of a layered paper-cut lightbox diorama: a moonlit pine forest with a deer in a clearing, five stacked paper layers with visible depth and soft shadows between each layer, warm LED backlight glowing through the cut-outs, deep violet to indigo gradient, hyper-detailed paper fibre texture. Camera slowly slides left to right creating parallax between the layers, tiny paper stars twinkle, 9:16 vertical, 6 seconds, smooth and calm.\n\nNegative prompt: photorealistic people, text, watermark, flat lighting, blur.",
+    "video": "",
+    "thumbnail": "",
+    "tags": ["paper-cut", "lightbox", "forest", "parallax"],
+    "date": "2026-12-03",
+    "trending": true,
+    "published": true
+  },
+  {
+    "id": "003",
+    "title": "AI Baby Comedy Reel",
+    "category": "ai-video",
+    "description": "A serious toddler CEO runs a boardroom meeting. Pure deadpan comedy.",
+    "prompt": "Handheld-style 9:16 vertical video. A chubby toddler in a tiny navy business suit sits at the head of a glass boardroom table, holding a sippy cup like a coffee mug, staring down a row of unimpressed adults in suits. The toddler slams a small hand on the table, points dramatically at a chart, then lets out a satisfied giggle. Bright office daylight, natural skin tones, expressive faces, comedic timing, soft handheld camera movement, 6 seconds.\n\nNegative prompt: scary, distorted faces, extra limbs, text, watermark.",
+    "video": "",
+    "thumbnail": "",
+    "tags": ["baby", "comedy", "funny", "office"],
+    "date": "2026-12-05",
+    "trending": false,
+    "published": true
+  },
+  {
+    "id": "004",
+    "title": "Urdu Poetry Reel",
+    "category": "lyrics-reels",
+    "description": "Golden Nastaliq calligraphy glowing on a midnight-blue night sky with drifting embers.",
+    "prompt": "Vertical 9:16 typography reel. Elegant Nastaliq Urdu calligraphy in glowing gold appears word by word on a deep midnight-blue background, soft embers and tiny stars drift upward, gentle camera push-in, faint light bloom around the letters, calm and poetic mood, cinematic depth, 8 seconds.\n\nText to display: [PASTE YOUR URDU VERSE HERE]\n\nNegative prompt: misspelled letters, broken script, watermark, clutter.",
+    "video": "",
+    "thumbnail": "",
+    "tags": ["urdu", "poetry", "calligraphy", "lyrics"],
+    "date": "2026-12-08",
+    "trending": false,
+    "published": true
+  }
+]

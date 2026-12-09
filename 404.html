@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Redirecting… | 7t7editsPROMPT</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#06050a">
+<style>
+  html,body{height:100%;margin:0;background:#06050a;color:#f3f1fa;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+  body{display:grid;place-items:center;text-align:center;padding:24px}
+  h1{font-size:clamp(2rem,8vw,3.5rem);margin:0 0 8px;background:linear-gradient(135deg,#a78bfa,#e879f9);-webkit-background-clip:text;background-clip:text;color:transparent}
+  p{color:#a29fb5;margin:0 0 20px}
+  a{display:inline-block;background:linear-gradient(135deg,#7c3aed,#c026d3);color:#fff;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:999px}
+</style>
+</head>
+<body>
+<div id="msg" hidden>
+  <h1>Page not found</h1>
+  <p>That link doesn't lead anywhere. Try searching by prompt number instead.</p>
+  <a id="home" href="/">Back to the library</a>
+</div>
+<script>
+/* GitHub Pages serves this file for any missing URL. A missing /prompt/005
+   is sent to the app as ?p=005, which then shows Prompt #005 (or a friendly
+   "not found" if that number doesn't exist). */
+(function () {
+  var p = location.pathname, i = p.indexOf('/prompt/');
+  var base = i > -1 ? p.slice(0, i + 1) : p.replace(/[^\/]*$/, '');
+  if (i > -1) {
+    var m = p.slice(i + 8).match(/^(\d+)/);
+    if (m) { location.replace(base + '?p=' + m[1]); return; }
+  }
+  document.getElementById('home').href = base;
+  document.getElementById('msg').hidden = false;
+})();
+</script>
+</body>
+</html>
