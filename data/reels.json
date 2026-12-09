@@ -1,13 +1,13 @@
 [
   {
     "id": "001",
-    "title": "Romantic Cinematic Reel",
-    "category": "cinematic-reels",
-    "description": "A slow rooftop dance at blue hour with warm string lights and a teal-amber film grade.",
+    "title": "Malang song Reel",
+    "category": "paper-cut lightbox",
+    "description": "A paper cut light box skill edit on Malang song by harsh limbachiyaa and kunaal vermaa",
     "prompt": "Cinematic 9:16 vertical video. A couple slow-dancing on a rain-soaked rooftop at blue hour, city lights glowing as soft bokeh behind them, warm tungsten string lights overhead, gentle rain falling through the light. Slow dolly-in, anamorphic lens flare, shallow depth of field, subtle film grain, teal and amber color grade, emotional and intimate mood, 24fps, 8 seconds.\n\nNegative prompt: text, watermark, logo, distorted hands, extra fingers, flickering, low resolution.",
-    "video": "",
+    "video": "https://www.instagram.com/reel/DguZN35BYrn/?lqvp=MWtoNXozZzl3OXQ4",
     "thumbnail": "",
-    "tags": ["romantic", "cinematic", "rain", "couple"],
+    "tags": ["romantic", "paper-cut", "malang", "couple"],
     "date": "2026-12-01",
     "trending": true,
     "published": true
@@ -22,8 +22,8 @@
     "thumbnail": "",
     "tags": ["paper-cut", "lightbox", "forest", "parallax"],
     "date": "2026-12-03",
-    "trending": true,
-    "published": true
+    "trending": false,
+    "published": false
   },
   {
     "id": "003",
@@ -36,7 +36,7 @@
     "tags": ["baby", "comedy", "funny", "office"],
     "date": "2026-12-05",
     "trending": false,
-    "published": true
+    "published": false
   },
   {
     "id": "004",
@@ -49,6 +49,6 @@
     "tags": ["urdu", "poetry", "calligraphy", "lyrics"],
     "date": "2026-12-08",
     "trending": false,
-    "published": true
+    "published": false
   }
 ]
