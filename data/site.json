@@ -2,7 +2,7 @@
   "name": "7t7editsPROMPT",
   "tagline": "WATCH THE REEL. COPY THE PROMPT. CREATE YOUR OWN.",
   "description": "A free library of original AI-generated Reels. Watch the reel, copy the exact prompt, and create your own.",
-  "siteUrl": "",
+  "siteUrl": "https://7t7edits.github.io/7t7editsprompt/",
   "instagram": "7t7__edits",
   "categories": [
     { "id": "ai-video", "name": "AI Video Prompts" },
