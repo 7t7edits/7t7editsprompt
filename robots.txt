@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://7t7edits.github.io/7t7editsprompt/sitemap.xml
