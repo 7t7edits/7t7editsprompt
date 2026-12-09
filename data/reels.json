@@ -14,15 +14,15 @@
   },
   {
     "id": "002",
-    "title": "Paper-cut Lightbox Reel",
-    "category": "paper-cut-lightbox",
-    "description": "A glowing layered paper-cut shadow box of a moonlit forest, with slow camera parallax.",
-    "prompt": "Macro shot of a layered paper-cut lightbox diorama: a moonlit pine forest with a deer in a clearing, five stacked paper layers with visible depth and soft shadows between each layer, warm LED backlight glowing through the cut-outs, deep violet to indigo gradient, hyper-detailed paper fibre texture. Camera slowly slides left to right creating parallax between the layers, tiny paper stars twinkle, 9:16 vertical, 6 seconds, smooth and calm.\n\nNegative prompt: photorealistic people, text, watermark, flat lighting, blur.",
+    "title": "I met her again song Reel",
+    "category": "other-creative-prompts",
+    "description": "A ink line lyrics skill edit on i met her again song",
+    "prompt": "",
     "video": "",
     "thumbnail": "",
-    "tags": ["paper-cut", "lightbox", "forest", "parallax"],
+    "tags": ["inkline", "love", "i-met-her-again", "maanpanu"],
     "date": "2026-12-03",
-    "trending": false,
+    "trending": true,
     "published": false
   },
   {
